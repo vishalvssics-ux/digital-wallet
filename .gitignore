@@ -1,0 +1,92 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+
+# Generated plugin registrant
+**/GeneratedPluginRegistrant.*
+**/generated_plugin_registrant.*
+
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Symbolication and obfuscation
+app.*.symbols
+
+# Android related
+android/.gradle/
+android/app/build/
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+
+# iOS related
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+ios/Runner/GeneratedPluginRegistrant.*
+ios/build/
+macos/Pods/
+macos/Podfile.lock
+macos/Flutter/ephemeral/
+macos/build/
+
+# Web build
+web/.dart_tool/
+web/build/
+
+# Windows build
+windows/flutter/ephemeral/
+windows/build/
+
+# Linux build
+linux/flutter/ephemeral/
+linux/build/
+
+# IntelliJ related
+*.iml
+.idea/
+.idea_modules/
+*.ipr
+*.iws
+
+# VS Code related
+.vscode/
+.history/
+
+# Xcode related
+xcuserdata/
+*.xcuserstate
+*.xcworkspace
+DerivedData/
+
+# Misc
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Coverage
+coverage/
+test-coverage/
+
+# Firebase/Google configs (optional, uncomment if private)
+# google-services.json
+# GoogleService-Info.plist
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Others
+.env
+*.DS_Store

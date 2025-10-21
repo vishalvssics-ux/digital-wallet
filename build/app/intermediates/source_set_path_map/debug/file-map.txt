@@ -1,0 +1,53 @@
+com.example.neo_pay.app-jetified-window-1.2.0-0 C:\Users\visha\.gradle\caches\transforms-3\0acd432622b3277cf4b961141eed20db\transformed\jetified-window-1.2.0\res
+com.example.neo_pay.app-lifecycle-viewmodel-2.7.0-1 C:\Users\visha\.gradle\caches\transforms-3\0ed6e6d568bfd783f4dd496cb1bbdfd0\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.neo_pay.app-jetified-lifecycle-process-2.7.0-2 C:\Users\visha\.gradle\caches\transforms-3\1b834dcde578f1e25882be89d0246d27\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.neo_pay.app-preference-1.2.1-3 C:\Users\visha\.gradle\caches\transforms-3\2a655393a87be46bacc71b7a1cfaebc5\transformed\preference-1.2.1\res
+com.example.neo_pay.app-coordinatorlayout-1.0.0-4 C:\Users\visha\.gradle\caches\transforms-3\3439bb6456b80302ffdd524017e7a165\transformed\coordinatorlayout-1.0.0\res
+com.example.neo_pay.app-transition-1.4.1-5 C:\Users\visha\.gradle\caches\transforms-3\3d9c8f246375e0f8cd00abd385c86617\transformed\transition-1.4.1\res
+com.example.neo_pay.app-jetified-activity-1.9.3-6 C:\Users\visha\.gradle\caches\transforms-3\3e66c17797881d95604c060781517db1\transformed\jetified-activity-1.9.3\res
+com.example.neo_pay.app-jetified-window-java-1.2.0-7 C:\Users\visha\.gradle\caches\transforms-3\521f73875e6cb086e280e9edbd02fe92\transformed\jetified-window-java-1.2.0\res
+com.example.neo_pay.app-jetified-savedstate-1.2.1-8 C:\Users\visha\.gradle\caches\transforms-3\55de78c081a9e55795a001e1034052fa\transformed\jetified-savedstate-1.2.1\res
+com.example.neo_pay.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-9 C:\Users\visha\.gradle\caches\transforms-3\5673d472aaf812596b412f2c3322e53b\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.neo_pay.app-jetified-profileinstaller-1.3.1-10 C:\Users\visha\.gradle\caches\transforms-3\61c1660b8089f265178445a5646d8396\transformed\jetified-profileinstaller-1.3.1\res
+com.example.neo_pay.app-appcompat-1.6.1-11 C:\Users\visha\.gradle\caches\transforms-3\64f81af4ed008fa6baa6706d724daab1\transformed\appcompat-1.6.1\res
+com.example.neo_pay.app-jetified-lifecycle-viewmodel-ktx-2.7.0-12 C:\Users\visha\.gradle\caches\transforms-3\6642363339b976a0742be6663789eaa3\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.example.neo_pay.app-jetified-core-1.0.0-13 C:\Users\visha\.gradle\caches\transforms-3\67ce68be992fc311dbe75c22b19c7f2e\transformed\jetified-core-1.0.0\res
+com.example.neo_pay.app-jetified-tracing-1.2.0-14 C:\Users\visha\.gradle\caches\transforms-3\6922d40c0639825bfb54fd7dc4af501b\transformed\jetified-tracing-1.2.0\res
+com.example.neo_pay.app-jetified-datastore-release-15 C:\Users\visha\.gradle\caches\transforms-3\6a3413cb7849b3aee48e6840b4d4fd03\transformed\jetified-datastore-release\res
+com.example.neo_pay.app-jetified-emoji2-views-helper-1.2.0-16 C:\Users\visha\.gradle\caches\transforms-3\6f8482e482140053ccd98d558e2139f4\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.neo_pay.app-core-runtime-2.2.0-17 C:\Users\visha\.gradle\caches\transforms-3\73dcce1527a44b5a6a41ec7482a46eaa\transformed\core-runtime-2.2.0\res
+com.example.neo_pay.app-lifecycle-runtime-2.7.0-18 C:\Users\visha\.gradle\caches\transforms-3\7c3564f8e5e1563cdc4184bced3b1ce0\transformed\lifecycle-runtime-2.7.0\res
+com.example.neo_pay.app-lifecycle-livedata-2.7.0-19 C:\Users\visha\.gradle\caches\transforms-3\8e6650dcbd929687690c9c30468eaa28\transformed\lifecycle-livedata-2.7.0\res
+com.example.neo_pay.app-jetified-lifecycle-livedata-core-ktx-2.7.0-20 C:\Users\visha\.gradle\caches\transforms-3\9e249b53047a232ca3b8eea41f338d9c\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.neo_pay.app-jetified-core-ktx-1.13.1-21 C:\Users\visha\.gradle\caches\transforms-3\a3dac2809fdcf83c91c63cacf19c551f\transformed\jetified-core-ktx-1.13.1\res
+com.example.neo_pay.app-jetified-emoji2-1.2.0-22 C:\Users\visha\.gradle\caches\transforms-3\a99fae8bff84fc42fc81d3abf216c67b\transformed\jetified-emoji2-1.2.0\res
+com.example.neo_pay.app-jetified-datastore-core-release-23 C:\Users\visha\.gradle\caches\transforms-3\aca6a67c5265b787703ceadf81526a8c\transformed\jetified-datastore-core-release\res
+com.example.neo_pay.app-jetified-activity-ktx-1.9.3-24 C:\Users\visha\.gradle\caches\transforms-3\afa09df1b6d0bee67aa41a76ede29b7b\transformed\jetified-activity-ktx-1.9.3\res
+com.example.neo_pay.app-core-1.13.1-25 C:\Users\visha\.gradle\caches\transforms-3\bc69c0269511f5def5081c10b86a4d51\transformed\core-1.13.1\res
+com.example.neo_pay.app-jetified-zxing-android-embedded-4.3.0-26 C:\Users\visha\.gradle\caches\transforms-3\c0b0480ac0012660fa88e062c05b4c73\transformed\jetified-zxing-android-embedded-4.3.0\res
+com.example.neo_pay.app-jetified-appcompat-resources-1.6.1-27 C:\Users\visha\.gradle\caches\transforms-3\c13ad8504868e0b761ddccc6a1f2032a\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.neo_pay.app-jetified-annotation-experimental-1.4.0-28 C:\Users\visha\.gradle\caches\transforms-3\c309248ab6d316d8bc75af23d3318047\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.neo_pay.app-lifecycle-livedata-core-2.7.0-29 C:\Users\visha\.gradle\caches\transforms-3\c8d77589748ecef4da6fb11fa2339942\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.neo_pay.app-fragment-1.7.1-30 C:\Users\visha\.gradle\caches\transforms-3\c9ea3bfa8a8210f4c0c8820830e9e7b9\transformed\fragment-1.7.1\res
+com.example.neo_pay.app-jetified-datastore-preferences-release-31 C:\Users\visha\.gradle\caches\transforms-3\cb29171eaaa9dbfd289c1d2af3a8e2ca\transformed\jetified-datastore-preferences-release\res
+com.example.neo_pay.app-jetified-lifecycle-runtime-ktx-2.7.0-32 C:\Users\visha\.gradle\caches\transforms-3\cf2c8efa2cd8aee63f9bb6c4a7fdd11e\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.example.neo_pay.app-recyclerview-1.0.0-33 C:\Users\visha\.gradle\caches\transforms-3\d3c116d5588947dc9d27ce2287e6250b\transformed\recyclerview-1.0.0\res
+com.example.neo_pay.app-slidingpanelayout-1.2.0-34 C:\Users\visha\.gradle\caches\transforms-3\d4284d3c98c4598b0b92dd0aa8308669\transformed\slidingpanelayout-1.2.0\res
+com.example.neo_pay.app-jetified-savedstate-ktx-1.2.1-35 C:\Users\visha\.gradle\caches\transforms-3\d850a2fa618ca7d42b18d0666290db71\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.neo_pay.app-jetified-fragment-ktx-1.7.1-36 C:\Users\visha\.gradle\caches\transforms-3\ec42585dbc31e8e1b1ed77caffefe248\transformed\jetified-fragment-ktx-1.7.1\res
+com.example.neo_pay.app-jetified-startup-runtime-1.1.1-37 C:\Users\visha\.gradle\caches\transforms-3\f9559081e2cee4e6e0b72f558d372dda\transformed\jetified-startup-runtime-1.1.1\res
+com.example.neo_pay.app-debug-38 D:\Flutter Projects\Neo_Wallet.1.0\android\app\src\debug\res
+com.example.neo_pay.app-main-39 D:\Flutter Projects\Neo_Wallet.1.0\android\app\src\main\res
+com.example.neo_pay.app-pngs-40 D:\Flutter Projects\Neo_Wallet.1.0\build\app\generated\res\pngs\debug
+com.example.neo_pay.app-resValues-41 D:\Flutter Projects\Neo_Wallet.1.0\build\app\generated\res\resValues\debug
+com.example.neo_pay.app-packageDebugResources-42 D:\Flutter Projects\Neo_Wallet.1.0\build\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.neo_pay.app-packageDebugResources-43 D:\Flutter Projects\Neo_Wallet.1.0\build\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.neo_pay.app-merged_res-44 D:\Flutter Projects\Neo_Wallet.1.0\build\app\intermediates\merged_res\debug
+com.example.neo_pay.app-packaged_res-45 D:\Flutter Projects\Neo_Wallet.1.0\build\connectivity_plus\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-46 D:\Flutter Projects\Neo_Wallet.1.0\build\file_picker\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-47 D:\Flutter Projects\Neo_Wallet.1.0\build\flutter_contacts_service\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-48 D:\Flutter Projects\Neo_Wallet.1.0\build\flutter_plugin_android_lifecycle\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-49 D:\Flutter Projects\Neo_Wallet.1.0\build\image_picker_android\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-50 D:\Flutter Projects\Neo_Wallet.1.0\build\permission_handler_android\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-51 D:\Flutter Projects\Neo_Wallet.1.0\build\qr_code_scanner_plus\intermediates\packaged_res\debug
+com.example.neo_pay.app-packaged_res-52 D:\Flutter Projects\Neo_Wallet.1.0\build\shared_preferences_android\intermediates\packaged_res\debug
